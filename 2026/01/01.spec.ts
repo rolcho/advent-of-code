@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { createArrayFrom } from "../../utils/basicOperations";
+import { createArrayFrom } from "../../utils/basic-utils";
 import { threeCommon } from "./01";
 
 describe("Day 01", () => {

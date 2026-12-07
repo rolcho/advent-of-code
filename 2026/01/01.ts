@@ -1,12 +1,10 @@
+import { getFerquency } from "../../utils/basic-operations";
+
 export function threeCommon(
 	numberArray: number[],
 	order: "most" | "least",
 ): number {
-	const frequency = new Map<number, number>();
-
-	for (const current of numberArray) {
-		frequency.set(current, (frequency.get(current) ?? 0) + 1);
-	}
+	const frequency = getFerquency<number>(numberArray);
 	const sortedFrequency = [...frequency.entries()].sort((a, b) =>
 		order === "most" ? b[1] - a[1] : a[1] - b[1],
 	);
