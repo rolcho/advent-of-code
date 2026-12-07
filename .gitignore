@@ -1,9 +1,2 @@
 node_modules
-**/bin/
-**/obj/
-*.dll
-*.exe
-*.pdb
-*.userprefs
-*.vscode/
-*.lockb
+package-lock.json
